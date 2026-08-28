@@ -18,7 +18,7 @@ except:
 if not GEMINI_API_KEY:
     st.error("Gemini API key not found.")
     st.stop()
-clint = genai.Client(api_key=GEMINI_API_KEY)
+client = genai.Client(api_key=GEMINI_API_KEY)
 
 
 # --------------------------------------------------
